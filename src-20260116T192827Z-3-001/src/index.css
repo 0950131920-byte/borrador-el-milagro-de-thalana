@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fdf1f6; /* rosa suave */
+}
+
+.container {
+  background-color: white;
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3); /* dorado */
+}
+
+h1 {
+  color: #d4af37; /* dorado */
+  margin-bottom: 20px;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.menu button {
+  background-color: #f4c2d7; /* rosa */
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  color: #7a1c4a;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background-color: #d4af37; /* dorado */
+  color: white;
+}
+
+p {
+  color: #555;
+}
+.imagen-principal {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.imagen-principal {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+footer {
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+  color: #777;
+  font-size: 14px;
+}
